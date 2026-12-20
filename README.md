@@ -25,5 +25,14 @@ An interactive e-commerce sales analysis project developed using Python Pandas a
 ## Dashboard
 Power BI dashboard file: `FLIPKART DASHBOARD.pbix`
 
+## Dashboard Preview
+
+### Dashboard - Page 1
+![Flipkart Dashboard Page 1](flipkart-dashboard-preview-1.png)
+
+### Dashboard - Page 2
+![Flipkart Dashboard Page 2](flipkart-dashboard-preview-2.png)
+
+
 ## Author
 Khushboo Verma
